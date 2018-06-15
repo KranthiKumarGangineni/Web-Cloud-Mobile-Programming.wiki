@@ -29,3 +29,8 @@ Created a Login/ Registration Page for the Student to LogIn using "**LocalStorag
 Below is the UI created for the Student Login.
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/MainLoginPage.PNG)
+
+**Html Code Link: ** https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Source/StudentLoginPage.html
+
+Basic Validations are done to check for the Input fields using Jquery and we are showing Proper Error/ Success messages for different cases as below:
+
