@@ -30,7 +30,33 @@ Below is the UI created for the Student Login.
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/MainLoginPage.PNG)
 
-**Html Code Link: ** https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Source/StudentLoginPage.html
+**Html Code Link:** https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Source/StudentLoginPage.html
 
 Basic Validations are done to check for the Input fields using Jquery and we are showing Proper Error/ Success messages for different cases as below:
+
+_Case 1: Fields are Empty_
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/EmptyFields.PNG)
+
+_Case 2: Only Password is Empty_
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/PasswordEmpty.PNG)
+
+_Case 3: Successful Registration_
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/SuccessfulRegistration.PNG)
+
+_Case 4: Invalid Credentials_
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/InvalidCredentials.PNG)
+
+
+Coming to the coding Part, we are calling a Function as shown below which will do all the Required Validations and shows Successful/ Error messages and saves data to localstorage if there are no errors.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/SaveLoginCode.PNG)
+
+
+Once the Registration is Successful, the below code will check if the registered user credentials are matching or not when he tries to Login, On Successful Login only we will lead to CourseRegistration Page.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/VerifyLoginCode.PNG)
 
