@@ -22,3 +22,10 @@ Professor: Yug Yung Lee
 ***
 
 
+**1) Student Login/Registration Page:**
+
+Created a Login/ Registration Page for the Student to LogIn using "**LocalStorage**"
+
+Below is the UI created for the Student Login.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/MainLoginPage.PNG)
