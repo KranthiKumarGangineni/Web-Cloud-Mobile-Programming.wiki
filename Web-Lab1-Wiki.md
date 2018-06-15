@@ -73,6 +73,23 @@ Once the User Logged In Successfully, we will be navigating the Student to Cours
 We have different Cases in the page:
 
 > Choosing Education Level
+
 > Choosing the Semester
+
+**Ex:** 
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/Dropdown1.png)
+
 ) Choosing the Year to Enroll
+
 > Choosing the Career Option
+
+**Ex:**
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/Dropdown2.png)
+
+
+We are using Angular Js to iterate the Dropdown list as shown in below code:
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/ListIteration.PNG)
+
