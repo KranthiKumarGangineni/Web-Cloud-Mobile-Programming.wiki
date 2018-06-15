@@ -60,3 +60,19 @@ Once the Registration is Successful, the below code will check if the registered
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/VerifyLoginCode.PNG)
 
+
+***
+
+**2) Course Registration Page:**
+
+Once the User Logged In Successfully, we will be navigating the Student to Course Registration Page which looks like below.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/CourseRegistrationPage.PNG)
+
+
+We have different Cases in the page:
+
+> Choosing Education Level
+> Choosing the Semester
+) Choosing the Year to Enroll
+> Choosing the Career Option
