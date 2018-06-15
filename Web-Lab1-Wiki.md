@@ -226,3 +226,5 @@ Greetings in the Navigation bar is formed based on the LocalStorage EmailId as b
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/GuestFreetingFunction.PNG)
 
+
+**Checked for the Page Responsiveness as well by changing the size in browser, as we are using Completely Bootstrap responsive classes, the Page is very responsive.**
