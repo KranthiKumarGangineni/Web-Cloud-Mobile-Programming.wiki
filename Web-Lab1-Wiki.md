@@ -80,7 +80,7 @@ We have different Cases in the page:
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/Dropdown1.png)
 
-) Choosing the Year to Enroll
+> Choosing the Year to Enroll
 
 > Choosing the Career Option
 
@@ -92,4 +92,137 @@ We have different Cases in the page:
 We are using Angular Js to iterate the Dropdown list as shown in below code:
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/ListIteration.PNG)
+
+
+Once the Student selects the desired options and Clicks on Button "Search for My Courses", a UI will be displayed like below, where available courses are displayed as a collapsible div's (Using Bootstrap we built all the UI's):
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/CoursesSearch.PNG)
+
+
+_Case 1: On Click of any of the Course_
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/OnClickCourse1.PNG)
+
+
+It have different Sections (In any Course selected)
+
+> Course Descriptions (Which we can see from above Image)
+
+> Link/Image click to enroll for Course (Which we can see from above Image)
+
+> Instructors Information (Reviews, Ratings, Other Info)
+
+> Course Timings, Details, Credit Hours etc..
+
+> Course prerequisites
+
+> Similar Courses Online
+
+Above 4 Details will be like below:
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/Course2ClickOtherInfo.PNG)
+
+
+_Case 2: On Click of any Prerequisite_
+
+On Click of any Prerequisite, a Modal Box will be displayed with the Course description and number of Credit hours for the Course.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/ModalBoxPreReq.PNG)
+
+Here, we are using Bootstrap Modal box classes which are handling the required Display.
+
+
+_Case 3 : Ratings of the Instrcutor_
+
+When we hover on the 'Top Review for Instructor', we will be showing the top Review of the Instructor (We are using title attribute for this)
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/Ratings.png)
+
+
+_Case 4 : On Click of Online Courses_
+
+We will be navigating to similar Online Courses.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/OnlineCourses.png)
+
+
+_Case 5 : On Click of any Course Image/ Link_
+
+We will be leading to Course Enrollment Page which will look like below,
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/CoursesEnroll.PNG)
+
+
+**3) Course Enrollment:**
+
+
+As seen above, is the UI for Course Enrollment,
+On Click of Enroll, we will be displaying a Success message saying the Student Successfully enrolled into the Course and a Enroll button will be changed to 'Drop' button where the Student can be able to drop from the course.
+
+
+**Successful Enrollment:**
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/SuccesssFullEnrolling.PNG)
+
+
+**Successful Dropping**
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/SuccessFullDropping.PNG)
+
+
+Code for this Enroll/ Drop and Seats change is written using Angular Js like below,
+
+  `// Function to Enroll/Drop for a Course`
+    `$scope.enrollOrDrop = function (event) {`
+        `$scope.modifiedSeats = [];`
+
+        `// If Event is Enroll, then Modifying the Available Seats`
+        `if(event.target.innerHTML == 'Enroll'){`
+            `$scope.availableSeats.forEach(function (value) {`
+                `if(value.text == 'Available Seats'){`
+                    `// Decreasing the Available Seats`
+                    `value.seats = value.seats-1;`
+                `}`
+                `$scope.modifiedSeats.push(value);`
+            `});`
+            `$scope.availableSeats = $scope.modifiedSeats;`
+            `// Showing a Success Message`
+            `$("#successEnrolling").text("Congrats, You have Successfully Enrolled into the Course");`
+            `// Changing the Button text to Drop`
+            `$("#course1Enroll").text('Drop');`
+        `}else{`
+            `// Else, if Button Event is Drop`
+            `$scope.availableSeats.forEach(function (value) {`
+                `if(value.text == 'Available Seats'){`
+                    `// Increasing the Available Seats on Click of Drop`
+                    `value.seats = value.seats+1;`
+                `}`
+                `$scope.modifiedSeats.push(value);`
+            `});`
+            `$scope.availableSeats = $scope.modifiedSeats;`
+            `// Showing Success message of Dropping the class`
+            `$("#successEnrolling").text("Congrats, You have Successfully Dropped from the Course");`
+            `// Changing the button text to Enroll`
+            `$("#course1Enroll").text('Enroll');`
+        `}`
+    `};`
+
+
+Proper comments are given in each Html as well as the Javascript Code.
+
+We have a Navigation Bar at the Top, with Greetings to Students and a SignOut button.
+
+On Click of SignOut Student will be navigated to Login Page again.
+
+`$scope.signOut = function () {`
+        `window.location = "StudentLoginPage.html";`
+    `};`
+
+Greetings in the Navigation bar is formed based on the LocalStorage EmailId as below:
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab1/Documentation/GuestFreetingFunction.PNG)
 
