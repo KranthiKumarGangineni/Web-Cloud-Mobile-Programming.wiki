@@ -138,7 +138,7 @@ Used, same Twitter API Keys which are Generated for Web Lab2
 
 * On Click of Twitter Login, it will redirect to twitter app to request for Login Credentials,
 
-![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab3/Documentation/TwitterAuth.jpg)
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab3/Documentation/TwitterCredentials.jpg)
 
 * Authenticating the Twitter app,
 
