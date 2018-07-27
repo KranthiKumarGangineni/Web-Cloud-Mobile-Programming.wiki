@@ -34,13 +34,13 @@ Professor : Yug Yung Lee
 
 
 
-> **Storage** : Used Firebase File Storage and Firebase Database as well
+> **Task 1 - Storage** : Used Firebase File Storage and Firebase Database as well
 
 > For this, we created a Project in Firebase and given permissions to read and write from Storage in Firebase.
 
 > Database is also Configured with Read and Write access for this Task.
 
-> **Service** : Used Camera & Media Feature for this case where user can click a Picture or Choose a Picture.
+> **Task 2 - Service** : Used Camera & Media Feature for this case where user can click a Picture or Choose a Picture.
 
 * Project Creation:
 
@@ -162,5 +162,63 @@ Professor : Yug Yung Lee
 
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/URLForImagesDatabase.PNG)
+
+
+
+> **Task 3 - API** Used SocialMedia API (Instagram) to get the User Details and Profile Picture by giving the username.
+
+
+* UI for this Activity
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/InstagramUI.jpg)
+
+
+* JAVA code for fetching the Instagram API Details.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/InstagramJAVACode.PNG)
+
+
+> Checks if the input text is empty or not, if empty a TOAST error is thrown and error text is displayed in UI as well.
+
+
+ `// Checking If username is present or not`
+        `if (StringUtils.isEmpty(userText)) {`
+            `userNameText.setText("Username text is Mandatory !!");`
+            `// Throw a Toast saying username is mandatory`
+            `Toast.makeText(InstagramFetchProfilePicActivity.this,`
+                    `"Username text is Mandatory !!", Toast.LENGTH_LONG).show();`
+        `}`
+
+> If the insta username is given, we will be using URL, HttpURLConnection & BufferedReader to fetch the JSON Response.
+
+> If the HttpURLConnection Response Code is NOT 200 OR If the JSON Response is Empty, then we will be throwing a Toast saying the user doesn't exist and also the same is displayed in the UI.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/InstagramNoUserError.jpg)
+
+
+> If everything is fine, then using JSONObject, we will fetch the Required Fields and set the Required Text's to show the user details.
+
+
+`// Fetching Profile Pic Hd from JSON`
+                            `JSONObject jsonObject = jsonResult.getJSONObject("graphql").getJSONObject("user");`
+                            `String imageHdURL = jsonObject.getString("profile_pic_url_hd");`
+                            `System.out.println(imageHdURL);`
+                            `// Gliding Hd URL into Image View`
+                            `Glide.with(getApplicationContext()).load(imageHdURL).into(instaImageView);`
+                            `// Fetching Name & Displaying it in UI`
+                            `String userDetText = "Name : "+jsonObject.getString("full_name")`
+                                    `+"<br/> Followers Count : "+jsonObject.getJSONObject("edge_followed_by").getInt("count")`
+                                    `+"<br/> Following Count : "+jsonObject.getJSONObject("edge_follow").getInt("count");`
+                            `userNameText.setText(Html.fromHtml(userDetText));`
+
+
+
+> Final Output on Valid user search
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/InstagramOutput.jpg)
 
 
