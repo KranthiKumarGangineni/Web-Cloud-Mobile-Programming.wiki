@@ -34,9 +34,13 @@ Professor : Yug Yung Lee
 
 
 
-> Storage : Used Firebase File Storage and Firebase Database as well
+> **Storage** : Used Firebase File Storage and Firebase Database as well
+
 > For this, we created a Project in Firebase and given permissions to read and write from Storage in Firebase.
+
 > Database is also Configured with Read and Write access for this Task.
+
+> **Service** : Used Camera & Media Feature for this case where user can click a Picture or Choose a Picture.
 
 * Project Creation:
 
@@ -120,6 +124,43 @@ Professor : Yug Yung Lee
 
 
 * For Clicked Picture, we will be using the byteData of the Image & use same code as above to save the Image into FirebaseStorage.
+> For this Scenario also, the Listeners will be same as above.
 
 
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityClickPicActivityResultJAVA.PNG)
+
+
+
+**How this works in UI ?**
+***
+
+* On CLICK PIC button, it will Enable CAMERA Feature of the Mobile and User can Click a Pic and Select OK.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBImageClick.jpg)
+
+
+* Upload Button will be visible as shown above and OnClick of Upload, we will be showing a Progress Bar like below & Once the Image upload is Successful, a TOAST will be displayed saying Image Upload is Successful.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/ClickedPicUpload.jpg)
+
+
+* On CHOOSE, app will interact with Phone Media to select a Picture, On Selecting a Picture & Click on UPLOAD UI will look like below.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/ChoosenPicUpload.jpg)
+
+
+**We uploaded 3 Images, and this is how the Firebase Storage looks**
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/ImagesSavedFB.PNG)
+
+
+**Database storing the URL of each of the Stored File**
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/URLForImagesDatabase.PNG)
+
+
