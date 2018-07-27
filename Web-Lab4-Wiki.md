@@ -57,3 +57,69 @@ Professor : Yug Yung Lee
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBDatabaseRulesChange.PNG)
 
 
+> There will be 2 buttons initially in 'FIREBASE STORAGE' Activity.
+1. CHOOSE Button --> To Choose from Gallery.
+2. CLICK PIC Button --> To Click a Picture using Camera.
+3. Once we show the Image on UI after above 2 steps, there will be a UPLOAD Button present to upload the image to firebase storage.
+
+> UI for Firebase Activity
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBMainActivityUI.jpg)
+
+
+* Added Required JARS for Firebase.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FirebaseJARS.PNG)
+
+
+* On Click listeners for the 3 Methods.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityJAVA1.PNG)
+
+
+* On Click of CHOOSE, we will use Implicit Intent 'ACTION_GET_CONTENT' to ask user to select Image from Gallery.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivitySelectImageJAVA.PNG)
+
+
+
+> For this we gave permission in AndroidManifest.xml
+* Required Permissions added for APP.
+
+`<!-- Adding Permissions for Internet, Storage, Camera -->`
+    `<uses-permission android:name="android.permission.INTERNET" />`
+    `<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />`
+    `<uses-permission android:name="android.permission.CAMERA"></uses-permission>`
+
+
+* On Click of Picture, below method will be called, where INTENT is ACTION_IMAGE_CAPTURE.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityClickPicJAVA.PNG)
+
+
+* For both of the Scenarios above, further step is using 'OnActivityResult' method by checking the INTENT Codes used and based on the INTENT data, fetching the Images and showing it in UI.
+
+
+**JAVA code for OnActivityResult [Proper Comments are given in Each Step] :**
+> Get the Image in form of BitMap & set it into ImageView
+> Enabling the Visibility of 'UPLOAD' button after setting the Image.
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityResultCode.PNG)
+
+
+* Now, we will be using the FilePath Intent Data which the user choose from Gallery and save it to Firebase once user clicks on 'UPLOAD' Button.
+
+> For this Case, we will be using StorageReference Class of Firebase which have different Listeners i.e. OnSuccessListener,OnFailureListener, OnProgressListener.
+> OnSuccessListener, we will upload the Image and set a URL for the image in RealTimeDatabase.
+> OnFailureListener, we will show a TOAST to user saying Upload Failed.
+> OnProgressListener, we will show the user a ProgressBar of the % of Image Uploaded to Firebase.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityFileActivityResultJAVA.PNG)
+
+
+* For Clicked Picture, we will be using the byteData of the Image & use same code as above to save the Image into FirebaseStorage.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FBActivityClickPicActivityResultJAVA.PNG)
