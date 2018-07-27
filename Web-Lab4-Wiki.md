@@ -166,6 +166,8 @@ Professor : Yug Yung Lee
 
 
 > **Task 3 - API** Used SocialMedia API (Instagram) to get the User Details and Profile Picture by giving the username.
+***
+
 
 
 * UI for this Activity
@@ -222,3 +224,53 @@ Professor : Yug Yung Lee
 ![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/InstagramOutput.jpg)
 
 
+
+> **Task 4 - Grid Layout** For this Task, we used GridLayout to fetch the Stored Images from the Firebase.
+***
+
+
+For this we tried to fetch the stored firebase Images using DatabaseReference of Firebase.
+
+
+* JAVA Code:
+> We will get the Data as DatasnapShots, we will use 'datasnapshot.getChildren()' to fetch the stored files.
+
+Row, Columns are formed by dividing the Column Count, Row Count.
+
+`// Dividing Layout Width, Height by row count, column count`
+                `int layoutWidth = width / 3;`
+                `int layoutHeight = height / 2;`
+
+> Iterating the Snapshots and fetching the ImageURL and using Glide to set the ImageView which is created.
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FirebaseFetchImagesJAVA.PNG)
+
+
+* UI for the Stored Images in GridLayout
+
+
+![](https://github.com/KranthiKumarGangineni/Web-Cloud-Mobile-Programming/blob/master/Labs/Lab4/Documentation/FetchFirebaseImages.jpg)
+
+
+
+* Layout Code:
+
+
+`<?xml version="1.0" encoding="utf-8"?>`
+`<ScrollView`
+    `xmlns:android="http://schemas.android.com/apk/res/android"`
+    `android:layout_width="match_parent"`
+    `android:layout_height="wrap_content"`
+    `>`
+
+    `<GridLayout`
+        `android:layout_width="match_parent"`
+        `android:layout_height="wrap_content"`
+        `android:columnCount="3"`
+        `android:rowCount="10"`
+        `android:id="@+id/gridLayout"`
+        `>`
+        
+    `</GridLayout>`
+`</ScrollView>`
